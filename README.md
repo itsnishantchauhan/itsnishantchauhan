@@ -1,77 +1,29 @@
-# Hi there 👋, I'm Nishant Chauhan
+# Hi, I'm Nishant Chauhan 👋
 
-### Python Developer | Learning Web Development | Building Projects 🚀
+### Frontend Developer | React.js | JavaScript
 
-I'm passionate about learning programming by building real projects.
+I build responsive and user-friendly web interfaces using React.js, JavaScript, and modern frontend tools. I enjoy turning ideas into practical web applications and continuously improving my development skills.
 
-Currently, I'm focused on strengthening my Python skills and gradually moving into Web Development with HTML, CSS, JavaScript, and Flask.
+## Tech Stack
 
-I enjoy solving problems, writing clean code, and improving with every project I build.
+- **Frontend:** HTML5, CSS3, JavaScript, React.js
+- **Styling:** Tailwind CSS, DaisyUI
+- **State Management:** React Context API, Redux, Redux Toolkit
+- **Tools & APIs:** Git, GitHub, Vite, Axios, REST APIs
 
----
+## Featured Project
 
-## 👨‍💻 About Me
+### React News App
+A responsive news application with category-based browsing, search, API integration, and loading states.
 
-- 🐍 Python Developer
-- 📚 Currently learning Web Development
-- 🚀 Building projects to improve my development skills
-- 🌱 Learning one step at a time and documenting my journey
-- 💡 Interested in Python, Automation, and Web Development
+- **Live Demo:** https://react-news-app-gilt-chi.vercel.app/
+- **Source Code:** https://github.com/itsnishantchauhan/react-news-app
 
----
+## Connect with Me
 
-## 🛠 Tech Stack
-
-### Languages
-
-- Python
-
-### Currently Learning
-
-- HTML
-- CSS
-- JavaScript
-- Flask
-- Git & GitHub
+- **LinkedIn:** https://www.linkedin.com/in/nishant-chauhan-4a88b8437/
+- **GitHub:** https://github.com/itsnishantchauhan
 
 ---
 
-## 🚀 Featured Projects
-
-- 🔐 Password Manager
-- 📰 News App
-- 📁 File Organizer
-- 📱 QR Code Generator
-- 🧮 Timed Math Challenge
-- 🎮 Rock Paper Scissors
-
-More projects are available in my repositories.
-
----
-
-## 📈 GitHub Stats
-
-![Nishant's GitHub Stats](https://github-readme-stats.vercel.app/api?username=itsnishantchauhan&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=itsnishantchauhan&layout=compact)
-
----
-
-## 🎯 2026 Goals
-
-- ✅ Master Python
-- 🔄 Learn HTML, CSS & JavaScript
-- 🔄 Learn Flask
-- 🔄 Build Full Stack Projects
-- 🔄 Contribute to Open Source
-- 🔄 Prepare for Software Developer roles
-
----
-
-## 📫 Connect With Me
-
-- GitHub: https://github.com/itsnishantchauhan
-
----
-
-⭐ Thanks for visiting my profile!
+I'm currently looking for entry-level Frontend Developer / React.js Developer opportunities.
